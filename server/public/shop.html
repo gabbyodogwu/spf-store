@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Shop — Sophie's Place Fashion</title>
+<link rel="icon" href="/assets/logo.png">
+<link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+
+<header class="site-header" id="site-header"></header>
+
+<div class="page-title-bar">
+  <p class="eyebrow" id="page-eyebrow">Shop</p>
+  <h1 id="page-title">All pieces</h1>
+</div>
+
+<div class="shop-toolbar">
+  <div class="chip-row" id="chip-row">
+    <a class="chip" data-cat="all" href="/shop.html">All</a>
+    <a class="chip" data-cat="bags" href="/shop.html?category=bags">Bags</a>
+    <a class="chip" data-cat="shoes" href="/shop.html?category=shoes">Shoes</a>
+    <a class="chip" data-cat="sunglasses" href="/shop.html?category=sunglasses">Sunglasses</a>
+    <a class="chip" data-cat="accessories" href="/shop.html?category=accessories">Accessories</a>
+  </div>
+  <div class="search-box" id="search">
+    <svg viewBox="0 0 24 24" fill="none" stroke-width="1.6"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg>
+    <input type="text" id="search-input" placeholder="Search products...">
+  </div>
+</div>
+
+<div class="product-grid" id="product-grid">
+  <div class="product-thumb skeleton"></div>
+  <div class="product-thumb skeleton"></div>
+  <div class="product-thumb skeleton"></div>
+  <div class="product-thumb skeleton"></div>
+</div>
+
+<footer class="site-footer" id="site-footer"></footer>
+
+<script src="/js/common.js"></script>
+<script src="/js/shop.js"></script>
+</body>
+</html>

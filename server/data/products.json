@@ -1,0 +1,160 @@
+{
+  "products": [
+    {
+      "id": "p001",
+      "name": "Camille Structured Tote",
+      "category": "bags",
+      "price": 45000,
+      "stock": 8,
+      "description": "A structured top-handle tote in soft grained leather, roomy enough for everyday essentials with a detachable shoulder strap.",
+      "images": [
+        "https://images.unsplash.com/photo-1584917865442-de89df76afd3?w=900&q=80"
+      ],
+      "featured": true,
+      "createdAt": "2026-06-01T09:00:00.000Z"
+    },
+    {
+      "id": "p002",
+      "name": "Noir Quilted Crossbody",
+      "category": "bags",
+      "price": 32000,
+      "stock": 12,
+      "description": "A compact quilted crossbody with a polished chain strap — the everyday bag that still feels dressed up.",
+      "images": [
+        "https://images.unsplash.com/photo-1591561954557-26941169b49e?w=900&q=80"
+      ],
+      "featured": true,
+      "createdAt": "2026-06-01T09:05:00.000Z"
+    },
+    {
+      "id": "p003",
+      "name": "Sienna Woven Basket Bag",
+      "category": "bags",
+      "price": 27500,
+      "stock": 10,
+      "description": "Hand-woven straw basket bag with leather trim, perfect for sunny days and market runs.",
+      "images": [
+        "https://images.unsplash.com/photo-1590874103328-eac38a683ce7?w=900&q=80"
+      ],
+      "featured": false,
+      "createdAt": "2026-06-01T09:10:00.000Z"
+    },
+    {
+      "id": "p004",
+      "name": "Mira Block Heel Sandals",
+      "category": "shoes",
+      "price": 29000,
+      "stock": 6,
+      "description": "Strappy block heel sandals in buttery faux leather — comfortable enough for all-day wear.",
+      "images": [
+        "https://images.unsplash.com/photo-1543163521-1bf539c55dd2?w=900&q=80"
+      ],
+      "featured": true,
+      "createdAt": "2026-06-02T09:00:00.000Z"
+    },
+    {
+      "id": "p005",
+      "name": "Aurora White Sneakers",
+      "category": "shoes",
+      "price": 38000,
+      "stock": 15,
+      "description": "Clean, minimal leather sneakers that go with everything from denim to dresses.",
+      "images": [
+        "https://images.unsplash.com/photo-1560769629-975ec94e6a86?w=900&q=80"
+      ],
+      "featured": true,
+      "createdAt": "2026-06-02T09:05:00.000Z"
+    },
+    {
+      "id": "p006",
+      "name": "Rosette Pointed Flats",
+      "category": "shoes",
+      "price": 24000,
+      "stock": 8,
+      "description": "Pointed-toe ballet flats with a soft rosette detail, cushioned insole for all-day comfort.",
+      "images": [
+        "https://images.unsplash.com/photo-1518049362265-d5b2a6467637?w=900&q=80"
+      ],
+      "featured": false,
+      "createdAt": "2026-06-02T09:10:00.000Z"
+    },
+    {
+      "id": "p007",
+      "name": "Riviera Cat-Eye Sunglasses",
+      "category": "sunglasses",
+      "price": 18500,
+      "stock": 20,
+      "description": "Oversized cat-eye sunglasses with UV400 protection and a tortoiseshell frame.",
+      "images": [
+        "https://images.unsplash.com/photo-1511499767150-a48a237f0083?w=900&q=80"
+      ],
+      "featured": true,
+      "createdAt": "2026-06-03T09:00:00.000Z"
+    },
+    {
+      "id": "p008",
+      "name": "Classic Gold Aviators",
+      "category": "sunglasses",
+      "price": 21000,
+      "stock": 14,
+      "description": "Timeless aviator sunglasses with gold-tone frame and gradient lenses.",
+      "images": [
+        "https://images.unsplash.com/photo-1473496169904-658ba7c44d8a?w=900&q=80"
+      ],
+      "featured": false,
+      "createdAt": "2026-06-03T09:05:00.000Z"
+    },
+    {
+      "id": "p009",
+      "name": "Sunday Round Frames",
+      "category": "sunglasses",
+      "price": 16000,
+      "stock": 18,
+      "description": "Round vintage-inspired frames in a light tortoise finish, perfect for everyday wear.",
+      "images": [
+        "https://images.unsplash.com/photo-1508296695146-257a814070b4?w=900&q=80"
+      ],
+      "featured": true,
+      "createdAt": "2026-06-03T09:10:00.000Z"
+    },
+    {
+      "id": "p010",
+      "name": "Layered Gold Necklace Set",
+      "category": "accessories",
+      "price": 15000,
+      "stock": 25,
+      "description": "A set of three delicate gold-plated layering necklaces that can be worn together or separately.",
+      "images": [
+        "https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?w=900&q=80"
+      ],
+      "featured": true,
+      "createdAt": "2026-06-04T09:00:00.000Z"
+    },
+    {
+      "id": "p011",
+      "name": "Woven Leather Belt",
+      "category": "accessories",
+      "price": 12500,
+      "stock": 16,
+      "description": "A hand-woven leather belt with a brushed gold buckle, made to cinch dresses and denim alike.",
+      "images": [
+        "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=900&q=80"
+      ],
+      "featured": false,
+      "createdAt": "2026-06-04T09:05:00.000Z"
+    },
+    {
+      "id": "p012",
+      "name": "Silk Print Headscarf",
+      "category": "accessories",
+      "price": 9500,
+      "stock": 22,
+      "description": "A soft silk-blend headscarf with a hand-drawn print, styles as a headwrap, neck tie or bag charm.",
+      "images": [
+        "https://images.unsplash.com/photo-1601924994987-69e26d50dc26?w=900&q=80"
+      ],
+      "featured": true,
+      "createdAt": "2026-06-04T09:10:00.000Z"
+    }
+  ]
+}

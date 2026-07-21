@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Admin Dashboard — Sophie's Place Fashion</title>
+<link rel="icon" href="/assets/logo.png">
+<link rel="stylesheet" href="/admin/css/admin.css">
+</head>
+<body>
+
+<div class="admin-shell">
+  <aside class="admin-sidebar">
+    <div class="brand">
+      <img src="/assets/logo.png" alt="Sophie's Place Fashion">
+      <span>SPF Admin</span>
+    </div>
+    <a class="side-link active" data-view="products" href="#products">Products</a>
+    <a class="side-link" data-view="orders" href="#orders">Orders</a>
+    <div class="side-bottom">
+      <a class="side-link" href="/index.html" target="_blank">View store &#8599;</a>
+      <a class="side-link" id="logout-link" href="#">Sign out</a>
+    </div>
+  </aside>
+
+  <main class="admin-main">
+
+    <!-- PRODUCTS VIEW -->
+    <div id="view-products">
+      <div class="admin-topbar">
+        <div>
+          <h1>Products</h1>
+          <p>Add, edit or remove items for sale.</p>
+        </div>
+        <button class="btn" id="new-product-btn">+ Add product</button>
+      </div>
+
+      <div class="stats-row" id="stats-row"></div>
+
+      <div class="panel">
+        <div class="panel-header">
+          <strong>All products</strong>
+          <input type="text" id="product-search" placeholder="Search products..." style="border:1px solid var(--line);padding:9px 12px;border-radius:2px;font-family:inherit;font-size:13px;min-width:220px;">
+        </div>
+        <table>
+          <thead>
+            <tr><th>Product</th><th>Category</th><th>Price</th><th>Stock</th><th>Status</th><th></th></tr>
+          </thead>
+          <tbody id="products-tbody">
+            <tr><td colspan="6" class="empty-cell">Loading...</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <!-- ORDERS VIEW -->
+    <div id="view-orders" style="display:none;">
+      <div class="admin-topbar">
+        <div>
+          <h1>Orders</h1>
+          <p>Track and update order status.</p>
+        </div>
+      </div>
+      <div class="panel">
+        <table>
+          <thead>
+            <tr><th>Reference</th><th>Customer</th><th>Store</th><th>Items</th><th>Total</th><th>Status</th><th></th></tr>
+          </thead>
+          <tbody id="orders-tbody">
+            <tr><td colspan="7" class="empty-cell">Loading...</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+  </main>
+</div>
+
+<!-- Product modal -->
+<div class="modal-overlay" id="product-modal">
+  <div class="modal">
+    <h2 id="modal-title">Add product</h2>
+    <form id="product-form">
+      <input type="hidden" id="pf-id">
+      <div class="field">
+        <label for="pf-name">Product name</label>
+        <input type="text" id="pf-name" required>
+      </div>
+      <div class="field-row">
+        <div class="field">
+          <label for="pf-category">Category</label>
+          <select id="pf-category" required>
+            <option value="bags">Bags</option>
+            <option value="shoes">Shoes</option>
+            <option value="sunglasses">Sunglasses</option>
+            <option value="accessories">Accessories</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="pf-price">Price (₦)</label>
+          <input type="number" id="pf-price" min="0" step="1" required>
+        </div>
+      </div>
+      <div class="field-row">
+        <div class="field">
+          <label for="pf-stock">Stock quantity</label>
+          <input type="number" id="pf-stock" min="0" step="1" required>
+        </div>
+        <div class="field">
+          <label for="pf-featured">Featured</label>
+          <div class="checkbox-row">
+            <input type="checkbox" id="pf-featured">
+            <span style="font-size:13px;color:var(--muted);">Show on homepage</span>
+          </div>
+        </div>
+      </div>
+      <div class="field">
+        <label for="pf-description">Description</label>
+        <textarea id="pf-description" rows="3" required></textarea>
+      </div>
+      <div class="field">
+        <label>Product photo</label>
+        <div class="upload-row">
+          <input type="file" id="pf-image-file" accept="image/*">
+          <span style="font-size:12px;color:var(--muted);">or</span>
+          <input type="text" id="pf-image-url" placeholder="Paste an image URL" style="flex:1;min-width:160px;">
+        </div>
+        <p class="helper-text">Upload a photo from your device, or paste a link to an image already online.</p>
+        <div class="image-preview-row" id="image-preview-row"></div>
+      </div>
+      <p class="error-text" id="product-form-error"></p>
+      <div class="modal-actions">
+        <button type="button" class="btn btn-outline" id="modal-cancel">Cancel</button>
+        <button type="submit" class="btn" id="modal-save">Save product</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<!-- Delete confirm modal -->
+<div class="modal-overlay" id="delete-modal">
+  <div class="modal" style="max-width:400px;">
+    <h2>Remove this product?</h2>
+    <p style="color:var(--muted);font-size:14px;margin-top:10px;">This can't be undone. The item will no longer appear in the store.</p>
+    <div class="modal-actions">
+      <button type="button" class="btn btn-outline" id="delete-cancel">Cancel</button>
+      <button type="button" class="btn btn-danger" id="delete-confirm">Remove product</button>
+    </div>
+  </div>
+</div>
+
+<script src="/admin/js/admin.js"></script>
+</body>
+</html>
